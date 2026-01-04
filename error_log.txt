@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "E:\EssentialWatch\backend\app.py", line 4, in <module>
+    from backend.database.seed_data import seed_database
+  File "E:\EssentialWatch\backend\database\seed_data.py", line 3, in <module>
+    from backend.auth.auth_utils import hash_password
+  File "E:\EssentialWatch\backend\auth\__init__.py", line 2, in <module>
+    from .auth_service import (
+    ...<6 lines>...
+    )
+  File "E:\EssentialWatch\backend\auth\auth_service.py", line 8, in <module>
+    from backend.config import JWT_SECRET, JWT_ALGORITHM, JWT_EXP_DAYS, OTP_TTL_SECONDS
+ImportError: cannot import name 'JWT_SECRET' from 'backend.config' (E:\EssentialWatch\backend\config.py)
